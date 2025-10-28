@@ -274,16 +274,7 @@ The app is built with:
 - Clear separation of concerns
 - Error handling throughout
 
-## Future Enhancements
-
-Potential improvements:
-
-- Persistent storage for IP lookup history
-- Additional cryptocurrency pairs
-- Price alerts and notifications
-- Chart visualization improvements
-- Dark mode support
-- Custom image upload functionality
+- **Ready-to-use APK**: There is already a build in the `builds/` folder that can be used for testing
 
 ## License
 

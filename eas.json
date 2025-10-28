@@ -4,37 +4,24 @@
   },
   "build": {
     "development": {
-      "node": "20.19.4",
       "developmentClient": true,
       "distribution": "internal",
       "android": {
-        "gradleCommand": ":app:assembleRelease",
-        "image": "default",
-        "env": {
-          "JAVA_HOME": "/home/expo/.gradle/jdks/17.0.12+7"
-        }
+        "image": "sdk-52",
+        "buildType": "apk"
       }
     },
     "preview": {
-      "node": "20.19.4",
       "distribution": "internal",
       "android": {
-        "buildType": "apk",
-        "image": "default",
-        "env": {
-          "JAVA_HOME": "/home/expo/.gradle/jdks/17.0.12+7"
-        }
+        "image": "sdk-52",
+        "buildType": "apk"
       }
     },
     "production": {
-      "node": "20.19.4",
       "android": {
-        "buildType": "apk",
-        "image": "default",
-        "gradleCommand": ":app:assembleRelease",
-        "env": {
-          "JAVA_HOME": "/home/expo/.gradle/jdks/17.0.12+7"
-        }
+        "image": "sdk-52",
+        "buildType": "apk"
       }
     }
   },
